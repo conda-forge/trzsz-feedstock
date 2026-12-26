@@ -1,5 +1,5 @@
 context:
-  version: "1.2.1"
+  version: "1.2.2"
 
 package:
   name: trzsz
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/trzsz/trzsz-go/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 70c34280e942eb235267b0dbbf3782617896f8a496ef067e7b0da06bf7410629
+  sha256: fdff38d10095adc69ec9915fc7544ced895af7260669765054d6527be33e787c
 
 build:
   number: 0
